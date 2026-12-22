@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # R history and workspace
 .Rhistory
 .RData
