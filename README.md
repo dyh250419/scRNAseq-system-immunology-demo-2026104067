@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # R history and workspace
 .Rhistory
 .RData
@@ -38,3 +39,4 @@ results/objects/
 # Temporary files
 results/tmp/
 figures/tmp/
+
